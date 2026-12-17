@@ -1,0 +1,427 @@
+@charset "utf-8";
+/*
+  
+
+/* =============================================
+	Base layout styles used by mobile devices
+	up to 480px and cascaded to larger devices
+	unless superceded by other styles.
+   =============================================
+*/
+
+html {
+	height: 100%;
+	background-color: rgba(58,53,49,1.00);
+}
+img, object, embed, video, iframe {
+	max-width: 100%;
+}
+header {
+	margin: 10px;
+	width: 96%;
+	text-align: center;
+}
+header img {
+	width: 110px;
+	height: auto;
+}
+body {
+	margin-left: auto;
+	margin-right: auto;
+	width: 81.9%;
+	padding-left: 4.55%;
+	padding-right: 4.55%;
+	clear: none;
+	float: none;
+	min-height: 100%;
+	background-color: #1a1a1a;
+	color: #ece4d8;
+	font-family: Verdana, Geneva, sans-serif;
+	line-height: 1.6;
+}
+a {
+	color: #e8924a;
+}
+a:hover, a:focus {
+	color: #ffffff;
+}
+h1, h2, h3 {
+	font-family: Impact, "Arial Black", sans-serif;
+	font-weight: normal;
+	letter-spacing: 0.5px;
+	line-height: 1.15;
+}
+h2 { font-size: 1.5em; color: #e8924a; }
+h3 { font-size: 1.15em; color: #e8924a; }
+
+/* ---------- Navigation (stacked buttons on mobile) ---------- */
+nav ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+nav li {
+	display: block;
+	margin-bottom: 6px;
+}
+nav a {
+	display: block;
+	padding: 0.6em 1em;
+	background-color: #2a2a2a;
+	color: #ece4d8;
+	text-decoration: none;
+	text-align: center;
+	font-weight: bold;
+	border: 1px solid #5a5a5a;
+	border-radius: 3px;
+}
+nav a:hover, nav a:focus, nav a.current {
+	background-color: #d9711c;
+	color: #111111;
+}
+
+/* ---------- Page title bar ---------- */
+.page-title {
+	margin: 0 0 1em 0;
+	padding: 0.35em 0.5em;
+	background-color: #d9711c;
+	color: #111111;
+	font-size: 1.4em;
+	text-align: center;
+}
+
+/* ---------- Shared content styles ---------- */
+article {
+	margin-bottom: 1.5em;
+}
+.hero {
+	text-align: center;
+}
+.hero img {
+	width: 80%;
+	max-width: 300px;
+	height: auto;
+	border-radius: 50%;
+}
+.card {
+	margin-bottom: 1em;
+	padding: 0.8em;
+	background-color: #2a2a2a;
+	border: 1px solid #5a5a5a;
+	text-align: center;
+}
+.card img {
+	height: auto;
+}
+.card p {
+	margin: 0.3em 0 0 0;
+}
+.cta-btn {
+	display: inline-block;
+	padding: 0.7em 1.6em;
+	background-color: #d9711c;
+	color: #111111;
+	font-family: inherit;
+	font-size: 1em;
+	font-weight: bold;
+	text-decoration: none;
+	border: 0;
+	border-radius: 3px;
+	cursor: pointer;
+}
+.cta-btn:hover, .cta-btn:focus {
+	background-color: #a85512;
+	color: #ffffff;
+}
+.cta-band {
+	padding: 1em;
+	background-color: #2a2a2a;
+	border-radius: 4px;
+	text-align: center;
+}
+
+/* ---------- Products table ---------- */
+.table-wrap {
+	overflow-x: auto;
+}
+table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.85em;
+}
+caption {
+	text-align: left;
+	padding-bottom: 0.4em;
+	color: #a99f93;
+}
+th, td {
+	padding: 0.5em;
+	text-align: left;
+	border-bottom: 1px solid #3a3a3a;
+}
+thead th {
+	background-color: #d9711c;
+	color: #111111;
+}
+tbody tr:nth-child(even) {
+	background-color: #242424;
+}
+tbody tr:nth-child(odd) {
+	background-color: #2a2a2a;
+}
+.buy-btn {
+	display: inline-block;
+	padding: 0.2em 0.7em;
+	background-color: #d9711c;
+	color: #111111;
+	font-weight: bold;
+	text-decoration: none;
+	border-radius: 3px;
+	white-space: nowrap;
+}
+.buy-btn:hover, .buy-btn:focus {
+	background-color: #ffffff;
+}
+.photo-stack img {
+	display: block;
+	width: 100%;
+	height: auto;
+	margin-bottom: 0.8em;
+}
+
+/* ---------- Contact form ---------- */
+form {
+	padding: 0.5em;
+}
+fieldset {
+	border: 1px solid #d9711c;
+	border-radius: 4px;
+}
+legend {
+	padding: 0 0.5em;
+	color: #e8924a;
+	font-weight: bold;
+}
+label {
+	display: block;
+	font-weight: bold;
+	margin-bottom: 0.2em;
+}
+input[type="checkbox"] + label {
+	display: inline;
+}
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0.4em;
+	font-family: inherit;
+	font-size: 1em;
+	color: #111111;
+	background-color: #f4efe8;
+	border: 1px solid #5a5a5a;
+	border-radius: 3px;
+}
+
+/* ---------- Reviews and gallery ---------- */
+.review-box {
+	padding: 0.8em 1em;
+	background-color: #d9711c;
+	color: #111111;
+	border-radius: 4px;
+}
+.review-box h2 {
+	color: #111111;
+}
+blockquote {
+	margin: 0 0 1em 0;
+	font-size: 0.9em;
+}
+blockquote p {
+	margin: 0 0 0.2em 0;
+}
+cite {
+	font-weight: bold;
+}
+.video-wrap {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	background-color: #000000;
+}
+.video-wrap iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+.gallery {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.gallery img {
+	flex: 1 1 45%;
+	height: 100px;
+	object-fit: cover;
+}
+
+/* ---------- Footer ---------- */
+footer {
+	width: 96%;
+	clear: left;
+	text-align: center;
+	font-size: 0.8em;
+	margin-top: 30px;
+	padding-bottom: 20px;
+	border-top: 2px solid #d9711c;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+}
+footer ul {
+	list-style-type: none;
+	margin: 0 0 1em 0;
+	padding: 0;
+}
+footer li {
+	display: inline-block;
+	padding: 0.3em 0.8em;
+}
+.copyright {
+	font-size: 0.85em;
+	color: #a99f93;
+}
+
+
+/* =============================================
+	Tablet layout styles used by devices
+	481px to 768px and cascaded to larger
+	devices.
+   =============================================
+*/
+
+@media only screen and (min-width: 481px) {
+body {
+	width: 91.14%;
+	padding-left: 0.93%;
+	padding-right: 0.93%;
+	clear: none;
+	float: none;
+	margin-left: auto;
+}
+header {
+	display: flex;
+	align-items: center;
+	gap: 1em;
+	text-align: left;
+}
+header img {
+	width: 80px;
+}
+nav {
+	flex: 1;
+}
+nav ul {
+	display: flex;
+	gap: 6px;
+}
+nav li {
+	flex: 1;
+	display: flex;
+	margin-bottom: 0;
+}
+nav a {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.page-title {
+	font-size: 1.7em;
+}
+
+/* hero: logo on the left, slogan on the right */
+.hero {
+	display: flex;
+	align-items: center;
+	gap: 1.5em;
+	text-align: left;
+}
+.hero img {
+	flex: 0 0 40%;
+	width: 40%;
+}
+.hero h2 {
+	font-size: 2.2em;
+}
+
+/* three deal cards in a row */
+.card-row {
+	display: flex;
+	gap: 1em;
+}
+.card {
+	flex: 1;
+	margin-bottom: 0;
+}
+
+/* two-column articles: table + photos, form + photos, reviews + video */
+.split {
+	display: flex;
+	gap: 1.2em;
+	align-items: flex-start;
+}
+.split > * {
+	flex: 1 1 60%;
+}
+.split > .photo-stack, .split > .review-box {
+	flex: 1 1 35%;
+}
+.split > .photo-stack.narrow {
+	flex: 0 0 22%;
+}
+.split.form-area > form {
+	flex: 1 1 70%;
+}
+.gallery img {
+	flex: 1 1 15%;
+}
+
+footer {
+	font-size: 1em;
+}
+}
+
+
+/* =============================================
+	Desktop layout styles used by devices
+	769px and larger.
+   =============================================
+*/
+
+@media only screen and (min-width: 769px) {
+html {
+	background-color: rgba(20,18,16,1.00);
+	margin: 0px auto;
+}
+body {
+	width: 88.2%;
+	max-width: 800px;
+	padding-left: 0.9%;
+	padding-right: 0.9%;
+	margin: auto;
+	clear: none;
+	float: none;
+	margin-left: auto;
+	background-color: #1a1a1a;
+	-moz-box-shadow: rgba(168,85,18,0.9) 20px 0px 25px, rgba(168,85,18,0.9) -20px 0px 25px;
+	-webkit-box-shadow: rgba(168,85,18,0.9) 20px 0px 25px, rgba(168,85,18,0.9) -20px 0px 25px;
+	box-shadow: rgba(168,85,18,0.9) 20px 0px 25px, rgba(168,85,18,0.9) -20px 0px 25px;
+}
+header img {
+	width: 90px;
+}
+footer {
+	font-size: 1em;
+}
+}
