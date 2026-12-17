@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--
+
+    Author: Seye Akeredolu
+    Date:   Fall 2026
+
+    Filename: contact.html
+
+	Start project: Provided layout in CMIS 410
+	These web pages are for educational purposes only - all content and information should be considered
+fictional.
+  -->
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+   <title>Strykin Supplements | Contact Us</title>
+
+   <!-- link to the stylesheet shared by every page of the site -->
+   <link href="layout1.css" rel="stylesheet" />
+</head>
+<body>
+<!-- Header: logo and navigation (same on every page) -->
+  <header>
+	<a href="index.html"><img src="images/logo-small.png" alt="Strykin Supplements tiger logo - return to home page" width="200" height="200" /></a>
+	<nav>
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="products.html">Products</a></li>
+			<li><a class="current" href="contact.html">Contact Us</a></li>
+			<li><a href="reviews.html">Reviews &amp; Gallery</a></li>
+		</ul>
+	</nav>
+	</header>
+
+	<h1 class="page-title">Still Have Questions? Drop Us a Line!</h1>
+
+  <article class="split form-area">
+	<div class="photo-stack narrow">
+		<img src="images/sprint.jpg" alt="Athletes doing agility drills on a field" width="500" height="603" />
+		<img src="images/lifting.jpg" alt="Athlete performing an overhead barbell lift" width="600" height="324" />
+		<img src="images/chalk.jpg" alt="Lifter chalking hands before a barbell lift" width="600" height="332" />
+	</div>
+	<form action="mailto:info@strykinsupplements.com" method="post" enctype="text/plain">
+		<fieldset>
+			<legend>Send us a message</legend>
+			<p><label for="firstname">First name:</label>
+			<input type="text" id="firstname" name="firstname" placeholder="First" required /></p>
+			<p><label for="lastname">Last name:</label>
+			<input type="text" id="lastname" name="lastname" placeholder="Last" required /></p>
+			<p><label for="email">Email:</label>
+			<input type="email" id="email" name="email" placeholder="example@email.com" required /></p>
+			<p><label for="phone">Phone:</label>
+			<input type="tel" id="phone" name="phone" placeholder="(000) 000-0000" /></p>
+			<p><label for="subject">Subject:</label>
+			<select id="subject" name="subject">
+				<option value="product">Product question</option>
+				<option value="order">Order help</option>
+				<option value="consult">Free consultation</option>
+				<option value="other">Other</option>
+			</select></p>
+			<p><label for="comments">Comments:</label>
+			<textarea id="comments" name="comments" rows="5" placeholder="Comments"></textarea></p>
+			<p><input type="checkbox" id="joinlist" name="joinlist" value="yes" checked />
+			<label for="joinlist">Join email list: Sign me up!</label></p>
+			<p><input class="cta-btn" type="submit" value="Send Message" /></p>
+		</fieldset>
+	</form>
+  </article>
+
+    <!-- Footer: contact information and links (same on every page) -->
+  <footer>
+	<p>Email: <a href="mailto:info@strykinsupplements.com">info@strykinsupplements.com</a> &#8226; Call: <a href="tel:+15558675309">(555) 867-5309</a></p>
+	<ul>
+		<li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+		<li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+		<li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+	</ul>
+	<p class="copyright">&copy; 2026 Strykin Supplements. These statements have not been evaluated by the FDA. Our products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+   </footer>
+</body>
+
+</html>
